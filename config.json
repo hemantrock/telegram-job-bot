@@ -1,0 +1,13 @@
+{
+    "telegram_user_id": 1987654935,
+    "preferences": {
+        "keywords": [
+            "Angular",
+            "frontend",
+            "freelance"
+        ],
+        "location": "Remote",
+        "job_type": "Full-time"
+    },
+    "subscribed": true
+}
